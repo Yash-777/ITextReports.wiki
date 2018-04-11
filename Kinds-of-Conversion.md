@@ -44,5 +44,5 @@ UN_BOXING : From type Boolean to type boolean
 ```
 
 ![](http://javaconceptoftheday.com/wp-content/uploads/2014/11/widening-Vs-boxing.png)
-
+![](https://www.ntu.edu.sg/home/ehchua/programming/java/images/OOP_WrapperClass.png)
  * [How java auto boxing/unboxing works?](https://stackoverflow.com/a/22648696/5081877)
