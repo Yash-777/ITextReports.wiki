@@ -17,11 +17,11 @@ The Format Painter copies formatting from one place and applies it to another.
 
 #### [Freeze panes to lock rows and columns](https://support.microsoft.com/en-us/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f)
 
-To keep an area of a worksheet visible while you scroll to another area of the worksheet, go to the View tab, where you can Freeze Panes to lock specific rows and columns in place, or you can Split panes to create separate windows of the same worksheet.
+To keep a section of a worksheet visible while scrolling in Excel, go to the View tab. Use Freeze Panes to lock specific rows or columns in place, or use Split to create separate scrollable sections within the same worksheet.
 
 | Steps | Image |
 | :-- | :--: |
-| * Select the cell below the rows and to the right of the columns you want to keep visible when you scroll.<br />* Select `View > Freeze Panes > Freeze Panes`. | ![](https://support.content.office.net/en-us/media/f869675c-37c2-4140-9d9f-194478d3bd58.png) |
+| * Select the cell below the rows and to the right of the columns you want to keep visible when you scroll.<br />* Select `View > Freeze Panes > Freeze Panes`. | ![image](https://github.com/user-attachments/assets/2bbdf9d3-b53a-428f-88bb-5a09fe5f05dd) |
 
 
 > [Filter for unique values or remove duplicate values](https://support.microsoft.com/en-us/office/filter-for-unique-values-or-remove-duplicate-values-ccf664b0-81d6-449b-bbe1-8daaec1e83c2)
